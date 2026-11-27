@@ -52,8 +52,10 @@ struct Node {
     }
 
     Node operator-(Node& other_node) {
-        other_node.value * -1.0f;
-        return *this + (other_node);
+        Node* negate_node = new Node(-1.0f);
+        Node* prod_node = new Node(other_node * (*negate_node));
+        // 'new' needed to move negate node from stack (temporary storage) to heap (long-term storage) before leaving scope
+        return (*prod_node) + (*this);
     }
 
     Node tanh() {
@@ -67,7 +69,7 @@ struct Node {
             gradient += (1.0f - (tanh * tanh)) * r_out_node_grad_defined.gradient;
         };
 
-
+        return out_node;
     }
 
     void buildGraph(Node* p_node, std::vector<Node*>& r_graph, std::set<Node*>& r_visited) {
