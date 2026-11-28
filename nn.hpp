@@ -1,3 +1,5 @@
+#pragma once
+
 #include "engine.hpp"
 
 #include <random>
@@ -76,7 +78,7 @@ struct MultiLayerPerceptron {
     }
 };
 
-int main() {
+/*int main() {
     std::vector<std::shared_ptr<Node>> ps_node_inputs = {std::make_shared<Node>(0.25f), std::make_shared<Node>(0.75f)};
 
     int x_size = int(ps_node_inputs.size());
@@ -86,5 +88,5 @@ int main() {
 
     std::cout << std::to_string(mlp.forwardPass(ps_node_inputs)[0]->value) + "\n";
     return 0;
-}
+}*/
 
