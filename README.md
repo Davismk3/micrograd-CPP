@@ -1,5 +1,5 @@
 # micrograd-CPP
-Brushing up on NN fundamentals for an interview. Decided to write Andrej Karpathy's micrograd (Python) in C++. I learned how (and why) to use shared pointers and pointers to functions for this.
+Brushing up on NN fundamentals for an interview. Decided to write Andrej Karpathy's micrograd (Python) in C++. Many classes and methods are renamed for clarity. I think `Node` is a better name than `Value`, for example. I learned how (and why) to use shared pointers and pointers to functions for this.
 
 ### Learn m and b for y = mx + b
 
