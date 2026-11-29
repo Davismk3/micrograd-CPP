@@ -1,7 +1,7 @@
 # micrograd-CPP
 Brushing up on NN fundamentals for an interview. Decided to rewrite Andrej Karpathy's micrograd (Python) in C++. Many classes and methods are renamed for my own understanding. It's easier for me to understand Karpathy's `Value` object renamed to `Node`, for example.
 
-I learned how (and why) to use shared pointers and pointers to functions for this.
+I learned how (and why) to use shared pointers and pointers to functions for this. It's no wonder why Python is the preferred language...
 
 ### Learn m and b for y = mx + b
 
